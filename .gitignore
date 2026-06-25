@@ -1,0 +1,21 @@
+# dependencies
+node_modules/
+dist/
+dist-ssr/
+
+# rust / tauri
+src-tauri/target/
+src-tauri/gen/
+
+# bundled ffmpeg binaries (downloaded at build time, too big for git)
+src-tauri/binaries/ffmpeg-*
+src-tauri/binaries/ffprobe-*
+
+# build logs
+build*.log
+
+# editor / os
+.DS_Store
+*.local
+.vscode/*
+!.vscode/extensions.json
